@@ -26,7 +26,7 @@ export default async function Comments({ id }) {
       <h4 className="font-semibold mb-2">Comments</h4>
       <div className="flex flex-col gap-2">
         {comments.length === 0 ? (
-          <p className="text-gray-600">No comments yet.</p>
+          <p className="text-gray-900">No comments yet.</p>
         ) : (
           comments.map((comment) => (
             <div
